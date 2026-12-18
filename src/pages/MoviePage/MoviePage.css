@@ -1,0 +1,56 @@
+.MoviePage {
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 2px solid #222;
+}
+
+.MovieForm {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.MovieForm input {
+    flex-grow: 1;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.MovieForm button {
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.MovieListTitle {
+    margin: 0 0 10px;
+    font-weight: 600;
+}
+
+.MovieList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.MovieItem {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.MovieItem input {
+    flex-grow: 1;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.MovieItem button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 4px 8px;
+}
